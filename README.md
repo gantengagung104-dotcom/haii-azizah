@@ -1,5 +1,7 @@
 # haii-azizah
 bacanya pelan-pelan yaa
+
+
 haii azizah, maaf ngechat kamu tengah malem gini, aku yakin kamu udah tidur, mungkin kamu bisa baca ini besok pagi dan sepertinya ini akan jadi closure terakhir dari aku.
 
 selama ini aku berusaha banget untuk jadi apa yang kamu suka, beberapa hal aku cari tau, beberapa hal aku coba ubah, beberapa hal aku pelajari demi bisa jadi orang yang kamu suka, tapi kenyataannya aku tetap tidak bisa menjadi orang yang kamu sukai itu, aku sakit, tapi aku gak bisa memaksakan kehendak kamu juga, tapi gapapa, aku seneng pernah kenal dan deket sama kamu, kalau di lain waktu kamu tiba-tiba berubah fikiran, aku berharap kamu tidak sungkan untuk menghubungi aku lagii... (aku sih berharapnya hari itu bakal beneran dateng)
